@@ -8,7 +8,6 @@ prefix: text
 /:cl:
 ```
 
-Multiple blocks can be entered, to logically split changes up or to credit multiple authors.
 Once your PR is merged, a bot will automatically generate the changelog for you.
 
 Valid prefixes are:
