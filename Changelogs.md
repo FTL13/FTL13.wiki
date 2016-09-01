@@ -8,8 +8,6 @@ prefix: text
 /:cl:
 ```
 
-Once your PR is merged, a bot will automatically generate the changelog for you.
-
 Valid prefixes are:
 - ![add](https://github.com/tgstation/-tg-station/blob/master/html/tick-circle.png) `add` (or `rscadd`)
 - ![del](https://github.com/tgstation/-tg-station/blob/master/html/cross-circle.png) `del` (or `rscdel`)
